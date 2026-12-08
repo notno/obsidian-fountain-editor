@@ -5,3 +5,5 @@ allowBuilds:
   esbuild: true
   sharp: true
   unrs-resolver: true
+overrides:
+  xo>typescript: 6.0.3
